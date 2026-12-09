@@ -70,6 +70,14 @@ public class CharacterBuildDataLoader {
         add("Gepard",gepardBuild());
         add("The Dahlia",thedahliaBuild());
         add("Herta",hertaBuild());
+        add("Aventurine", aventurineBuild());
+        add("Nihilux - Aeon Aha", ahaBuild());
+        add("Pearl", pearlBuild());
+        add("Sparxie", sparxieBuild());
+        add("Aventurine Waveflair", waventurineBuild());
+        add("Robin Summeretto", robinsBuild());
+
+
     }
 
     private void add(String name, CharacterBuildResponse build) {
@@ -368,7 +376,7 @@ public class CharacterBuildDataLoader {
                 variant(
                         "Follow-Up Team",
                         List.of(
-                                team("BiS Team", "Mortenax Blade", "Ashveil", "Tribbie", "Dan Heng Permansor Terrae")
+                                team("BiS Team", "Mortenax Blade", "Ashveil", "Aventurine Waveflair", "Dan Heng Permansor Terrae")
                         ),
                         List.of(
                                 rec(DPS,
@@ -530,7 +538,7 @@ public class CharacterBuildDataLoader {
                 variant(
                         "Dual DPS Team",
                         List.of(
-                                team("BiS Team", "Ashveil", "Mortenax Blade", "Tribbie", "Hyacine"),
+                                team("BiS Team", "Ashveil", "Mortenax Blade", "Aventurine Waveflair", "Hyacine"),
                                 team("Sustainless Team", "Acheron", "Mortenax Blade", "Tribbie", "Welt")),
                         List.of(
                                 rec(DPS,
@@ -539,13 +547,13 @@ public class CharacterBuildDataLoader {
                                         List.of("Moze")
                                 ),
                                 rec(AMPLIFIER,
-                                        List.of("Tribbie"),
-                                        List.of("Robin"),
+                                        List.of("Aventurine Waveflair","Robin Summeretto", "Tribbie"),
+                                        List.of(),
                                         List.of()
                                 ),
                                 rec(SUSTAIN,
                                         List.of("Hyacine", "Dan Heng Permansor Terrae"),
-                                        List.of("Huohuo", "Aventurine", "Luocha"),
+                                        List.of("Huohuo", "Aventurine", "Pearl"),
                                         List.of("Gallagher")
                                 )
                         )
@@ -838,13 +846,13 @@ public class CharacterBuildDataLoader {
                 variant(
                         "Main DPS Team",
                         List.of(
-                                team("BiS Team", "Dan Heng Imbibitor Lunae", "Sunday", "Sparkle", "Dan Heng Permansor Terrae"),
-                                team("F2P", "Dan Heng Imbibitor Lunae", "Yukong", "Asta", "Gallagher")
+                                team("BiS Team", "Dan Heng Imbibitor Lunae", "Robin Summeretto", "Sparkle", "Dan Heng Permansor Terrae"),
+                                team("F2P", "Dan Heng Imbibitor Lunae", "Welt", "Trailblazer (Remembrance)", "Huohuo")
                         ),
                         List.of(
                                 rec(AMPLIFIER,
-                                        List.of("Sunday", "Sparkle", "Cipher"),
-                                        List.of("Robin", "Tribbie", "Ruan Mei"),
+                                        List.of("Sunday", "Sparkle", "Robin Sumeretto"),
+                                        List.of("Tribbie", "Ruan Mei"),
                                         List.of("Yukong", "Asta", "Tingyun")
                                 ),
                                 rec(SUSTAIN,
@@ -871,17 +879,17 @@ public class CharacterBuildDataLoader {
                 variant(
                         "Main DPS Team",
                         List.of(
-                                team("BiS Team", "Evanescia", "Yao Guang", "Trailblazer (Elation)", "Huohuo"),
+                                team("BiS Team", "Evanescia", "Yao Guang", "Nihilux - Aeon Aha", "Pearl"),
                                 team("F2P", "Evanescia", "Trailblazer (Elation)", "Ruan Mei", "Gallagher")
                         ),
                         List.of(
                                 rec(AMPLIFIER,
-                                        List.of("Yao Guang", "Trailblazer (Elation)"),
+                                        List.of("Nihilux - Aeon Aha", "Yao Guang", "Trailblazer (Elation)"),
                                         List.of("Sparkle", "Tribbie", "Ruan Mei"),
                                         List.of()
                                 ),
                                 rec(SUSTAIN,
-                                        List.of("Dan Heng Permansor Terrae", "Huohuo"),
+                                        List.of("Pearl", "Dan Heng Permansor Terrae", "Huohuo"),
                                         List.of("Aventurine", "Hyacine"),
                                         List.of("Gallagher")
                                 )
@@ -908,9 +916,10 @@ public class CharacterBuildDataLoader {
     private CharacterBuildResponse himekonovaBuild() {
         return response(
                 variant(
-                        "Himeko Nova Premium - Decimation Team",
+                        "Himeko Nova Premium - Verdict Team",
                         List.of(
-                                team("BiS Team", "Himeko Nova", "Welt", "Mortenax Blade", "Huohuo")
+                                team("BiS Team", "Himeko Nova", "Sunday", "Sparkle", "Dan Heng Permansor Terrae"),
+                                team("BiS Team", "Himeko Nova", "Robin Summeretto", "Sunday", "Dan Heng Permansor Terrae")
                         ),
                         List.of(
                                 rec(SUSTAIN,
@@ -921,24 +930,21 @@ public class CharacterBuildDataLoader {
                         )
                 ),
                 variant(
-                        "Himeko Nova Premium - Verdict Team",
+                        "Himeko Nova Premium - Decimation Team",
                         List.of(
-                                team("BiS Team", "Himeko Nova", "Sunday", "Sparkle", "Dan Heng Permansor Terrae"),
-                                team("BiS Team", "Himeko Nova", "Mortenax Blade", "Trailblazer (Remembrance)", "Dan Heng Permansor Terrae")
+                                team("BiS Team", "Himeko Nova", "Welt", "Mortenax Blade", "Dan Heng Permansor Terrae"),
+                                team("BiS Team", "Himeko Nova", "Welt", "Robin Summeretto", "Dan Heng Permansor Terrae")
 
                         ),
                         List.of(
-
                         )
                 ),
                 variant(
                         "Himeko Nova Sustainless Team",
                         List.of(
-                                team("BiS Team", "Himeko Nova", "Mortenax Blade", "Welt", "Trailblazer (Remembrance)")
-
+                                team("BiS Team", "Himeko Nova", "Mortenax Blade", "Welt", "Robin Summeretto")
                         ),
                         List.of(
-
                         )
                 )
         );
@@ -949,12 +955,12 @@ public class CharacterBuildDataLoader {
                 variant(
                         "Saber Team",
                         List.of(
-                                team("BiS Team", "Gilgamesh", "Saber", "Mortenax Blade", "Huohuo"),
+                                team("BiS Team", "Gilgamesh", "Saber", "Robin Summeretto", "Huohuo"),
                                 team("F2P", "Gilgamesh", "Saber", "Trailblazer (Remembrance)", "Gallagher")
                         ),
                         List.of(
                                 rec(AMPLIFIER,
-                                        List.of("Mortenax Blade", "Tribbie"),
+                                        List.of("Robin Summeretto", "Mortenax Blade", "Tribbie"),
                                         List.of("Robin"),
                                         List.of("Trailblazer (Remembrance)")),
                                 rec(SUSTAIN,
@@ -981,11 +987,11 @@ public class CharacterBuildDataLoader {
                 variant(
                         "Gilgamesh Team",
                         List.of(
-                                team("BiS Team", "Gilgamesh", "Saber", "Mortenax Blade", "Huohuo"),
+                                team("BiS Team", "Gilgamesh", "Saber", "Robin Summeretto", "Huohuo"),
                                 team("F2P", "Gilgamesh", "Saber", "Trailblazer (Remembrance)", "Gallagher")
                         ), List.of(
                                 rec(AMPLIFIER,
-                                        List.of("Mortenax Blade", "Tribbie"),
+                                        List.of("Robin Summeretto", "Mortenax Blade", "Tribbie"),
                                         List.of("Robin"),
                                         List.of("Trailblazer (Remembrance)")),
                                 rec(SUSTAIN,
@@ -1299,17 +1305,17 @@ public class CharacterBuildDataLoader {
                 variant(
                         "Elation Team",
                         List.of(
-                                team("BiS Team", "Silver Wolf LV.999", "Sparxie", "Yao Guang", "Huohuo"),
+                                team("BiS Team", "Silver Wolf LV.999", "Nihilux - Aeon Aha", "Yao Guang", "Pearl"),
                                 team("BiS Team", "Silver Wolf LV.999", "Trailblazer (Elation)", "Yao Guang", "Huohuo")
                         ),
                         List.of(
                                 rec(AMPLIFIER,
-                                        List.of("Sparxie", "Yao Guang", "Trailblazer (Elation)"),
+                                        List.of("Sparxie", "Yao Guang", "Trailblazer (Elation)", "Nihilux - Aeon Aha"),
                                         List.of("Evanescia"),
                                         List.of("Asta")
                                 ),
                                 rec(SUSTAIN,
-                                        List.of("Huohuo"),
+                                        List.of("Pearl","Huohuo"),
                                         List.of("Dan Heng Permansor Terrae", "Fu Xuan"),
                                         List.of("Gallagher")
                                 )
@@ -1575,6 +1581,159 @@ public class CharacterBuildDataLoader {
                 )
         );
     }
+    private CharacterBuildResponse ahaBuild() {
+        return response(
+                variant(
+                        "Silver Wolf LV.999 Team",
+                        List.of(
+                                team("BiS Team", "Silver Wolf LV.999", "Nihilux - Aeon Aha", "Yao Guang", "Pearl")
+                        ),
+                        List.of(
+                        )
+                ),
+                variant(
+                        "Sparxie Team",
+                        List.of(
+                                team("BiS Team", "Sparxie", "Nihilux - Aeon Aha", "Yao Guang", "Pearl")
+                        ),
+                        List.of(
+                        )
+                ),
+                variant(
+                        "Evanescia Team",
+                        List.of(
+                                team("BiS Team", "Evanescia", "Nihilux - Aeon Aha", "Yao Guang", "Pearl")
+                        ),
+                        List.of(
+                        )
+                ),
+                variant(
+                        "Aventurine Waveflair Team",
+                        List.of(
+                                team("BiS Team", "Aventurine Waveflair", "Ashveil", "Nihilux - Aeon Aha", "Pearl")
+                        ),
+                        List.of(
+                        )
+                )
+        );
+    }
+    private CharacterBuildResponse sparxieBuild() {
+        return response(
+                variant(
+                        "Elation Team",
+                        List.of(
+                                team("BiS Team", "Silver Wolf LV.999", "Sparxie", "Yao Guang", "Pearl"),
+                                team("F2P Team", "Sparxie", "Trailblazer (Elation)", "Yao Guang", "Huohuo")
+                        ),
+                        List.of(
+                                rec(AMPLIFIER,
+                                        List.of("Yao Guang", "Trailblazer (Elation)", "Nihilux - Aeon Aha"),
+                                        List.of("Sparkle"),
+                                        List.of()
+                                ),
+                                rec(SUSTAIN,
+                                        List.of("Pearl","Huohuo"),
+                                        List.of("Dan Heng Permansor Terrae", "Fu Xuan"),
+                                        List.of("Gallagher")
+                                )
+                        )
+                ),
+                variant(
+                        "Nihilux - Aeon Aha Team",
+                        List.of(
+                                team("BiS Team", "Sparxie", "Nihilux - Aeon Aha", "Yao Guang", "Pearl")
+                        ),
+                        List.of(
+                        )
+                )
+        );
+    }
+    private CharacterBuildResponse waventurineBuild() {
+        return response(
+                variant(
+                        "Mortenax Ashveil Team",
+                        List.of(
+                                team("BiS Team", "Ashveil", "Mortenax Blade", "Aventurine Waveflair", "Hyacine")
+                        ),
+                        List.of(
+                        )
+                ),
+                variant(
+                        "Elation Team",
+                        List.of(
+                                team("BiS Team", "Silver Wolf LV.999", "Aventurine Waveflair", "Yao Guang", "Pearl")
+                        ),
+                        List.of(
+                        )
+                )
+        );
+    }
+    private CharacterBuildResponse pearlBuild() {
+        return response(
+                variant(
+                        "Silver Wolf LV.999 Team",
+                        List.of(
+                                team("BiS Team", "Silver Wolf LV.999", "Nihilux - Aeon Aha", "Yao Guang", "Pearl")
+                        ),
+                        List.of(
+                        )
+                ),
+                variant(
+                        "Sparxie Team",
+                        List.of(
+                                team("BiS Team", "Sparxie", "Nihilux - Aeon Aha", "Yao Guang", "Pearl")
+                        ),
+                        List.of(
+                        )
+                ),
+                variant(
+                        "Evanescia Team",
+                        List.of(
+                                team("BiS Team", "Evanescia", "Nihilux - Aeon Aha", "Yao Guang", "Pearl")
+                        ),
+                        List.of(
+                        )
+                ),
+                variant(
+                        "Aventurine Waveflair Team",
+                        List.of(
+                                team("BiS Team", "Aventurine Waveflair", "Ashveil", "Nihilux - Aeon Aha", "Pearl")
+                        ),
+                        List.of(
+                        )
+                )
+        );
+    }
+    private CharacterBuildResponse robinsBuild() {
+        return response(
+                variant(
+                        "Himeko Nova Premium - Verdict Team",
+                        List.of(
+                                team("BiS Team", "Himeko Nova", "Robin Summeretto", "Sunday", "Dan Heng Permansor Terrae")
+                        ),
+                        List.of(
+                        )
+                ),
+                variant(
+                        "Himeko Nova Premium - Decimation Team",
+                        List.of(
+                                team("BiS Team", "Himeko Nova", "Welt", "Robin Summeretto", "Dan Heng Permansor Terrae")
+
+                        ),
+                        List.of(
+                        )
+                ),
+                variant(
+                        "Saber Gilgamesh Team",
+                        List.of(
+                                team("BiS Team", "Gilgamesh", "Saber", "Robin Summeretto", "Huohuo")
+                        ),
+                        List.of(
+                        )
+                )
+        );
+    }
+
 
 
 }
