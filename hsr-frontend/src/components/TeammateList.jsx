@@ -8,7 +8,7 @@ export default function TeammateList({ recommendations, characters, ownedCharact
             display: "flex",
             flexDirection: "column",
             gap: "25px",
-            marginTop: "25px",
+            marginTop: "10px",
             // border: "1px solid #1b2a3a",
             // borderRadius: "12px",
             // padding: "16px",
@@ -16,7 +16,7 @@ export default function TeammateList({ recommendations, characters, ownedCharact
         }}>
             {recommendations.map((group, i) => (
                 <div key={i}>
-                    <div style={{ color: "#dbe7ff", fontWeight: "700", marginBottom: "12px", fontSize: "18px" }}>
+                    <div style={{ color: "#dbe7ff", fontWeight: "700", marginBottom: "10px", fontSize: "18px" }}>
                         {group.type}
                     </div>
 
@@ -51,7 +51,7 @@ function CharacterColumn({ title, color, names, characters, ownedCharacterIds, o
                     const isOwned = charData && ownedCharacterIds.has(charData.id);
 
                     return (
-                        <div key={idx} style={{ width: "70px" }}>
+                        <div key={idx} style={{ width: "76px" }}>
                             <CharacterAvatar
                                 name={name}
                                 iconUrl={charData?.iconUrl}

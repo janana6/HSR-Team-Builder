@@ -9,7 +9,14 @@ export default function CharacterGrid({
                                           onSelectCharacter,
                                       }) {
     return (
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "6px", marginTop: "25px" }}>
+        <div style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
+            gridAutoRows: "1fr",
+            alignItems: "start",
+            marginTop: "25px",
+            rowGap: "8px",
+        }}>
             {characters.map((c) => {
                 const isOwned = isEditingRoster ? stagedOwnedIds.has(c.id) : ownedCharacterIds.has(c.id);
                 const isSelected = selectedCharacter?.id === c.id;
@@ -26,7 +33,7 @@ export default function CharacterGrid({
                             name={c.name}
                             iconUrl={c.iconUrl}
                             isOwned={isOwned}
-                            size="90%"
+                            size="80%"
                             fontSize="13px"
                             border={isSelected ? "2px solid #2563eb" : "1px solid #112234"}
                             onClick={() => onSelectCharacter(c, isOwned)}

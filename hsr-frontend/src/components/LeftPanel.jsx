@@ -17,7 +17,7 @@ export default function LeftPanel({
             flex: "0 0 30%",
             border: "1px solid #112234",
             borderRadius: "20px",
-            padding: "15px",
+            padding: "10px",
             background: "#0f1525",
             boxShadow: "0 2px 8px rgba(0,0,0,0.05)",
         }}>
